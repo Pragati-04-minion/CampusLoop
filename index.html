@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusLoop | Smart Campus</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">C</div>
+      <div>
+        <h2>CampusLoop</h2>
+        <span>SMART CAMPUS</span>
+      </div>
+    </div>
+
+    <p class="menu-label">WORKSPACE</p>
+    <nav>
+      <a class="nav-link active" href="#dashboard">▦ <span>Dashboard</span></a>
+      <a class="nav-link" href="#report">＋ <span>Report an Issue</span></a>
+      <a class="nav-link" href="#tracking">◷ <span>Track Complaints</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="help-card">
+        <div class="help-icon">✦</div>
+        <h3>A better campus starts here.</h3>
+        <p>Your voice can make a difference.</p>
+      </div>
+      <div class="profile">
+        <div class="avatar">S</div>
+        <div><strong>Student Portal</strong><small>Campus Community</small></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="dashboard">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">YOUR CAMPUS, YOUR VOICE</p>
+        <h1>Campus Overview <span>✦</span></h1>
+      </div>
+      <div class="top-right">
+        <span class="live-dot"></span>
+        <span>Prototype Preview</span>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <span class="welcome-tag">✦ SMARTER CAMPUS. BETTER TOMORROW.</span>
+        <h2>Small reports.<br><span>Big improvements.</span></h2>
+        <p>Notice an issue around campus? Let us know. Together, we can make our campus better.</p>
+        <a href="#report" class="primary-btn">Report an Issue <span>→</span></a>
+      </div>
+      <div class="welcome-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-symbol">⌂</div>
+        <div class="floating-note note-one">✦ Student Voice</div>
+        <div class="floating-note note-two">✓ Better Campus</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-icon purple">▤</div>
+        <p>Total Reports</p>
+        <h2 id="totalCount">0</h2>
+        <small>All submitted reports</small>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon orange">◷</div>
+        <p>Pending</p>
+        <h2 id="pendingCount">0</h2>
+        <small>Waiting for review</small>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue">↻</div>
+        <p>In Progress</p>
+        <h2 id="progressCount">0</h2>
+        <small>Being addressed</small>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon green">✓</div>
+        <p>Resolved</p>
+        <h2 id="resolvedCount">0</h2>
+        <small>Successfully completed</small>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel report-panel" id="report">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MAKE YOUR VOICE HEARD</p>
+            <h2>Report a Campus Issue</h2>
+          </div>
+          <span class="step-badge">NEW REPORT</span>
+        </div>
+
+        <form id="complaintForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="studentName">Student Name</label>
+              <input id="studentName" type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="field">
+              <label for="department">Department</label>
+              <select id="department" required>
+                <option value="">Select department</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+                <option>IMCA</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="category">Issue Category</label>
+            <select id="category" required>
+              <option value="">Choose an issue category</option>
+              <option>Classroom</option>
+              <option>Cleanliness</option>
+              <option>Electricity</option>
+              <option>Water Supply</option>
+              <option>Library</option>
+              <option>Washroom</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="location">Issue Location</label>
+            <input id="location" type="text" placeholder="e.g. Library, Room 204" required>
+          </div>
+
+          <div class="field">
+            <label for="description">Describe the Issue</label>
+            <textarea id="description" rows="4" placeholder="Tell us what happened..." required></textarea>
+          </div>
+
+          <button type="submit" class="primary-btn submit-btn">Submit Report <span>→</span></button>
+          <p class="form-note">Your report will appear in the tracking section below.</p>
+        </form>
+      </div>
+
+      <div class="panel side-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Simple. Transparent.</h2>
+          </div>
+        </div>
+        <div class="process-list">
+          <div class="process-item">
+            <div class="process-number">01</div>
+            <div><h3>Report</h3><p>Share a campus issue through the form.</p></div>
+          </div>
+          <div class="process-item">
+            <div class="process-number">02</div>
+            <div><h3>Review</h3><p>The report can be reviewed by the admin.</p></div>
+          </div>
+          <div class="process-item">
+            <div class="process-number">03</div>
+            <div><h3>Track</h3><p>Follow the report's progress and status.</p></div>
+          </div>
+          <div class="process-item">
+            <div class="process-number">04</div>
+            <div><h3>Improve</h3><p>Work towards a better campus experience.</p></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <span>“</span>
+          <p>A better campus is built when every voice matters.</p>
+          <small>— THE CAMPUSLOOP IDEA</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel tracking-panel" id="tracking">
+      <div class="section-heading tracking-heading">
+        <div>
+          <p class="eyebrow">STAY UPDATED</p>
+          <h2>Recent Reports</h2>
+        </div>
+        <input id="searchInput" class="search-input" type="search" placeholder="⌕  Search reports...">
+      </div>
+      <div id="complaintList" class="complaint-list">
+        <div class="empty-state">
+          <div>▤</div>
+          <h3>No reports yet</h3>
+          <p>New campus reports will appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-brand">CampusLoop <span>✦</span></div>
+      <p>Designed to connect student voices with campus improvement.</p>
+      <small>Student Project Prototype · 2026</small>
+    </footer>
+  </main>
+</div>
+
+<div id="toast" class="toast">✓ Report submitted successfully!</div>
+<script src="script.js"></script>
+</body>
+</html>
